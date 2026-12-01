@@ -35,12 +35,6 @@ title: "Loves"
 .loves-category details[open] > summary::before {
   transform: rotate(90deg);
 }
-.loves-category .count {
-  font-weight: 400;
-  color: #9ca3af;
-  margin-left: 6px;
-  font-size: 0.9em;
-}
 .loves-category .list {
   padding: 8px 16px 12px 16px;
 }
@@ -55,8 +49,8 @@ title: "Loves"
 
 <div class="loves-category">
 
-<details open>
-<summary>anime <span class="count">(59)</span></summary>
+<details>
+<summary>anime</summary>
 <div class="list">
 
 - 可塑性记忆（最喜欢艾拉了！）
@@ -87,7 +81,7 @@ title: "Loves"
 - 间谍过家家
 - 刀剑神域
 - 好想告诉你
-- 人行电脑天使心
+- 人形电脑天使心
 - 孤独摇滚
 - 火影忍者
 - 国家队
@@ -101,7 +95,7 @@ title: "Loves"
 - 未来日记
 - eva
 - 游戏人生
-- 为美好的世界向上祝福
+- 为美好的世界献上祝福
 - 凉宫春日
 - 魔法少女小圆
 - 死亡笔记
@@ -130,7 +124,7 @@ title: "Loves"
 </details>
 
 <details>
-<summary>anime movie <span class="count">(16)</span></summary>
+<summary>anime movie</summary>
 <div class="list">
 
 - 天气之子
@@ -155,10 +149,9 @@ title: "Loves"
 </details>
 
 <details>
-<summary>cn anime <span class="count">(5)</span></summary>
+<summary>cn anime</summary>
 <div class="list">
 
-- 龙族
 - 狐妖小红娘
 - 镇魂街
 - 尸兄
@@ -168,7 +161,7 @@ title: "Loves"
 </details>
 
 <details>
-<summary>galgame <span class="count">(22)</span></summary>
+<summary>galgame</summary>
 <div class="list">
 
 - 可塑性记忆
@@ -189,13 +182,23 @@ title: "Loves"
 - 真爱百合
 - 变态监狱
 - 狐姬零
-- 变态监狱
 - 君与彼女与彼女之恋
 - 为主人献上圣罗的甜蜜侍奉
 - 夏日口袋
 - 心跳文学部
 - 海猫鸣泣之时
 - 星空列车与白的旅行
+
+</div>
+</details>
+
+<details>
+<summary>other</summary>
+<div class="list">
+
+- 底特律
+- 挪威的森林
+- 龙族
 
 </div>
 </details>
