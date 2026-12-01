@@ -22,9 +22,11 @@ jobs:
           hugo-version: '0.154.1'
           # extended: true  # 需SCSS/SASS支持时取消注释
 
-      # 步骤3：构建Hugo产物（生成public目录）
+      # 步骤3：关闭 Git 路径转义并构建Hugo产物（生成public目录），保证中文文件名的 GitInfo 可用
       - name: 构建Hugo网站
-        run: hugo --enableGitInfo --minify
+        run: |
+          git config core.quotepath false
+          hugo --enableGitInfo --minify
 
       # 步骤4：跨仓库部署到 hch1212.github.io 仓库（已修正参数名）
       - name: 部署到Pages仓库

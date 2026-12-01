@@ -11,4 +11,5 @@ git:
 .PHONY: run
 
 run:
+	git config core.quotepath false
 	hugo server -D
